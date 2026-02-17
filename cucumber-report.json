@@ -1,0 +1,1588 @@
+[
+  {
+    "description": "    Feature Description",
+    "elements": [
+      {
+        "description": "",
+        "id": "add-organization-feature;add-a-new-organization-with-different-visibility-options",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Add a new organization with different visibility options",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 534062099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User is signed in",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 498209200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "User navigates to the 'New Organization' page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 363591100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "User fills in the organization name 'Org-Public'",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 90947900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User selects 'Public' visibility option",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58481499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "User sets 'Repository admin' permission to 'checked'",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35898900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "User clicks on 'Create Organization' button to create the organization",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 166546899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "User should be redirected to the organization 'Org-Public' dashboard",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79618100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 216804000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "add-organization-feature;add-a-new-organization-with-different-visibility-options",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Add a new organization with different visibility options",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 306473099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User is signed in",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 400456099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "User navigates to the 'New Organization' page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 214420399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "User fills in the organization name 'Org-Limited'",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34050299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User selects 'Limited' visibility option",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47758500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "User sets 'Repository admin' permission to 'unchecked'",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 233999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "User clicks on 'Create Organization' button to create the organization",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 170384199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "User should be redirected to the organization 'Org-Limited' dashboard",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96798799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 236958599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "add-organization-feature;add-a-new-organization-with-different-visibility-options",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Add a new organization with different visibility options",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 319144299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User is signed in",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 312755799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "User navigates to the 'New Organization' page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 258918499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "User fills in the organization name 'Org-Private'",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94151200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User selects 'Private' visibility option",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56771200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "User sets 'Repository admin' permission to 'checked'",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46352299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "User clicks on 'Create Organization' button to create the organization",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 179741900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "User should be redirected to the organization 'Org-Private' dashboard",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\addOrg.step.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107626199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 264410200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "add-organization-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Add organization feature",
+    "tags": [],
+    "uri": "tests\\features\\addOrg.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "gitea-registration;successful-registration",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Successful registration",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 310560199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 182679299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User registers with unique credentials",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 279756999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "User should see the username in the nav bar",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41056300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 237134399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-registration;registration-validation-for-empty-or-invalid-fields",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Registration validation for empty or invalid fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 316462199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142197599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "User registers with username \"\", email \"valid@test.com\", password \"123456\" and confirm \"123456\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 171201999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "\"Username\" field should show \"required\" validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16463200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "User should remain on the Registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3304500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 205522800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-registration;registration-validation-for-empty-or-invalid-fields",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Registration validation for empty or invalid fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 520035899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 244303999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "User registers with username \"test\", email \"\", password \"123456\" and confirm \"123456\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 118051599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "\"Email\" field should show \"required\" validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17157600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "User should remain on the Registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2339799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 183790999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-registration;registration-validation-for-empty-or-invalid-fields",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Registration validation for empty or invalid fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 425154499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 160656100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "User registers with username \"test\", email \"invalid-email\", password \"123456\" and confirm \"123456\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177129800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "\"Email\" field should show \"invalid\" validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17129500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "User should remain on the Registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2362499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 181385500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-registration;registration-validation-for-empty-or-invalid-fields",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Registration validation for empty or invalid fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 403731099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174872599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "User registers with username \"test\", email \"valid@test.com\", password \"\" and confirm \"123456\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 152076800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "\"Password\" field should show \"required\" validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16429600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "User should remain on the Registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2087500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 191968299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-registration;registration-validation-for-empty-or-invalid-fields",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Registration validation for empty or invalid fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 384283799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 144623800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "User registers with username \"test\", email \"valid@test.com\", password \"123456\" and confirm \"\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77676900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "\"Confirm Password\" field should show \"required\" validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16452800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "User should remain on the Registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2214400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 191925000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-registration;registration-with-non-matching-passwords",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Registration with non-matching passwords",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 398259500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 145538099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "User registers with username \"testuser\", email \"test@test.com\", password \"123456\" and confirm \"654321\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 193819700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "Not matching passwords error should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34230999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "User should remain on the Registration page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\register.step.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2442999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 179540699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "gitea-registration",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Gitea Registration",
+    "tags": [],
+    "uri": "tests\\features\\register.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Sign in with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 394208300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140093799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User signs in with login \"test\" and password \"bquest1bquest1\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 148913200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should be signed in successfully and redirected to the dashboard",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55215899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 422985900
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Sign in with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 319073300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 160494399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User signs in with login \"negru@qamadness.com\" and password \"bquest1bquest1\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 206513699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User should be signed in successfully and redirected to the dashboard",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85625900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 235582399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Sign in with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 304588999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 146662400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "User signs in with login \"invalidUser\" and password \"bquest1bquest1\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78273600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "Incorrect credentials error should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35861199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "User should remain on the Sign In page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2704299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 157488799
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Sign in with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 412597800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142670500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "User signs in with login \"invalidEmail@invalid.com\" and password \"bquest1bquest1\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 122106999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "Incorrect credentials error should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38291299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "User should remain on the Sign In page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2383000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 188741399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Sign in with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 408736300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 162946700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "User signs in with login \"test\" and password \"invalidPassword\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174763699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "Incorrect credentials error should be visible",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32977800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "User should remain on the Sign In page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7413800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 225622600
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-empty-fields",
+        "keyword": "Scenario Outline",
+        "line": 36,
+        "name": "Sign in with empty fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 394275499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 147432599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "User signs in with login \"\" and password \"bquest1bquest1\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58599700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "\"Username\" field should show required field validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19514999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "User should remain on the Sign In page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1577199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 220960399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;sign-in-with-empty-fields",
+        "keyword": "Scenario Outline",
+        "line": 37,
+        "name": "Sign in with empty fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 411381100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 306805899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "User signs in with login \"test\" and password \"\"",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 69963999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "\"Password\" field should show required field validation",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19977399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "User should remain on the Sign In page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1705799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 180287399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;click-on-forgot-password-link",
+        "keyword": "Scenario",
+        "line": 40,
+        "name": "Click on Forgot password link",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 312015999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 154972100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "User clicks on \"Forgot password?\" link",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 75595699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "User should be redirected to the Forgot Password page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23822199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 165701300
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gitea-sign-in;click-on-sign-in-with-openid-button",
+        "keyword": "Scenario",
+        "line": 44,
+        "name": "Click on Sign In with OpenID button",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 453706099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the Gitea sign in page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186478100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 45,
+            "name": "User clicks on \"Sign In with OpenID\" button",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169729599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 46,
+            "name": "User should be redirected to the OpenID Login page",
+            "match": {
+              "location": "file:\\C:\\Users\\Anastasiia_Negru\\Desktop\\cucumberPractice\\tests\\steps\\signIn.step.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27039300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 200204600
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "gitea-sign-in",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Gitea Sign In",
+    "tags": [],
+    "uri": "tests\\features\\signIn.feature"
+  }
+]
